@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enzzo Praia · Aluguel de Cadeiras</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="praia-card">
+    <!-- CABEÇALHO -->
+    <div class="header-praia">
+      <div class="saudacao">
+        ☀️ Bom dia, seja bem-vindo!
+      </div>
+      <h1>
+        Enzzo Praia
+        <span>alugue a melhor e mais barata cadeira da praia</span>
+      </h1>
+      <div class="destaque-frase">
+        <i class="fas fa-umbrella-beach"></i> Conforto e economia garantidos
+      </div>
+    </div>
+
+    <!-- BARRA DE LOCAL DE ALUGUEL -->
+    <div class="local-aluguel">
+      <i class="fas fa-map-marker-alt"></i>
+      <span>Local de aluguel: <strong>Quiosque Enzzo Praia</strong> — Posto 5, em frente ao calçadão</span>
+      <i class="fas fa-clock"></i>
+      <span>Atendimento das <strong>8h às 18h</strong></span>
+    </div>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <div class="conteudo">
+      <!-- BENEFÍCIOS -->
+      <div class="beneficios">
+        <div class="beneficio-item"><i class="fas fa-check-circle"></i> Cadeiras higienizadas</div>
+        <div class="beneficio-item"><i class="fas fa-truck"></i> Entrega na areia</div>
+        <div class="beneficio-item"><i class="fas fa-medal"></i> Melhor preço do litoral</div>
+      </div>
+
+      <!-- GRID DE PRODUTOS -->
+      <div class="grid-cadeiras" id="gridCadeiras">
+        <!-- CADEIRA 1 -->
+        <div class="cadeira-card" data-id="1" data-nome="Cadeira Tradicional" data-preco="30">
+          <div class="icone-cadeira">🏖️</div>
+          <h3>Cadeira Tradicional</h3>
+          <p class="cadeira-desc">Conforto essencial, estrutura reforçada</p>
+          <div class="preco">R$ 30 <small>/dia</small></div>
+          <button class="btn-alugar" data-id="1" data-nome="Cadeira Tradicional" data-preco="30">
+            <i class="fas fa-cart-plus"></i> Alugar agora
+          </button>
+        </div>
+
+        <!-- CADEIRA 2 -->
+        <div class="cadeira-card" data-id="2" data-nome="Cadeira Premium" data-preco="30">
+          <div class="icone-cadeira">🪑</div>
+          <h3>Cadeira Premium</h3>
+          <p class="cadeira-desc">Tecido acolchoado, apoio de braço extra</p>
+          <div class="preco">R$ 30 <small>/dia</small></div>
+          <button class="btn-alugar" data-id="2" data-nome="Cadeira Premium" data-preco="30">
+            <i class="fas fa-cart-plus"></i> Alugar agora
+          </button>
+        </div>
+
+        <!-- CADEIRA 3 -->
+        <div class="cadeira-card" data-id="3" data-nome="Cadeira com Ombrelone" data-preco="30">
+          <div class="icone-cadeira">⛱️</div>
+          <h3>Cadeira + Ombrelone</h3>
+          <p class="cadeira-desc">Sombra e frescor para o dia todo</p>
+          <div class="preco">R$ 30 <small>/dia</small></div>
+          <button class="btn-alugar" data-id="3" data-nome="Cadeira com Ombrelone" data-preco="30">
+            <i class="fas fa-cart-plus"></i> Alugar agora
+          </button>
+        </div>
+      </div>
+
+      <!-- CARRINHO -->
+      <div class="carrinho-area" id="carrinhoArea">
+        <div class="resumo-aluguel" id="resumoAluguel">
+          <div class="resumo-item"><i class="fas fa-shopping-bag"></i> Nenhuma cadeira selecionada</div>
+        </div>
+        <div style="display: flex; align-items: center; gap: 15px; flex-wrap: wrap;">
+          <div class="total-pagar" id="totalPagar">
+            Total <span>R$ 0</span>
+          </div>
+          <button class="btn-limpar" id="btnLimpar">
+            <i class="fas fa-trash-alt"></i> Limpar
+          </button>
+        </div>
+      </div>
+
+      <!-- MENSAGEM DE FEEDBACK -->
+      <div class="mensagem-feedback" id="mensagemFeedback">
+        Selecione suas cadeiras e aproveite o sol! ☀️
+      </div>
+    </div>
+
+    <div class="footer">
+      <i class="fas fa-map-pin"></i> Enzzo Praia · Quiosque Enzzo Praia, Posto 5 · Atendimento das 8h às 18h
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
